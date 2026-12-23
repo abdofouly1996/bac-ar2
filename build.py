@@ -95,7 +95,12 @@ def lesson_page(l, prev_l, next_l):
     out += '  ' + meta + '\n'
     if l.get('tagline'):
         out += '  <p class="tagline">%s</p>\n' % html.escape(l['tagline'])
-    out += PLAYER.format(n=l['n'])
+    import os as _os
+    _v = ''
+    _ap = _os.path.join(BASE, 'audio', 'lesson%d.mp3' % l['n'])
+    if _os.path.exists(_ap):
+        _v = '?v=%d' % _os.path.getsize(_ap)
+    out += PLAYER.format(n=l['n']).replace('audio/lesson%d.mp3' % l['n'], 'audio/lesson%d.mp3%s' % (l['n'], _v))
     out += '  <article>\n' + l['body'] + '\n  </article>\n'
     out += QUIZ_BLOCK
     out += '  <p class="foot"><b>الشرح من تأليفنا</b> مبني على كتاب الطالب الرسمي لمادة اللغة العربية — الصف الثاني الثانوي، البكالوريا المصرية 2026 / 2027 (وزارة التربية والتعليم).<br>النص مش منقول من الكتاب، والموقع مش بينشر ملفات الوزارة.</p>\n'
