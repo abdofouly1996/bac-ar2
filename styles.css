@@ -373,3 +373,7 @@ table.units td.ltr{direction:ltr;text-align:center;font-weight:700}
 article h3{font-size:15px;font-weight:800;color:#0e7490;margin:18px 0 6px}
 .vocab td:first-child{font-weight:700;color:var(--brand);white-space:nowrap}
 .tagline{font-size:14px;color:var(--muted);margin:-6px 0 14px}
+
+/* ---- credit ---- */
+.credit{font-size:13px;color:var(--brand);font-weight:700;text-align:center;margin:16px auto 34px;padding:12px 10px 10px;border-top:1px solid var(--line);line-height:1.8;word-break:break-word;max-width:100%}
+@media(max-width:520px){.credit{font-size:12.5px;padding:12px 6px 10px;margin-bottom:38px}}

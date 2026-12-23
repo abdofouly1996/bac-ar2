@@ -103,6 +103,7 @@ def lesson_page(l, prev_l, next_l):
     out += PLAYER.format(n=l['n']).replace('audio/lesson%d.mp3' % l['n'], 'audio/lesson%d.mp3%s' % (l['n'], _v))
     out += '  <article>\n' + l['body'] + '\n  </article>\n'
     out += QUIZ_BLOCK
+    out += '  <p class="credit">تم التصميم بواسطة Abdulrahman El-Fouly</p>\n'
     out += '  <p class="foot"><b>الشرح من تأليفنا</b> مبني على كتاب الطالب الرسمي لمادة اللغة العربية — الصف الثاني الثانوي، البكالوريا المصرية 2026 / 2027 (وزارة التربية والتعليم).<br>النص مش منقول من الكتاب، والموقع مش بينشر ملفات الوزارة.</p>\n'
     out += navhtml + '\n</main>\n<script>window.QUIZ = %s;</script>\n<script src="player.js"></script>\n<script src="quiz.js"></script>\n</body>\n</html>\n' % qz
     return out
@@ -155,6 +156,7 @@ def index_page(lessons):
     <b>الموقع مفتوح مجانًا دلوقتي</b>
     <p>كل الدروس والأسئلة مفتوحة للقراءة والمذاكرة من غير تسجيل ولا دفع. الاشتراك هيتفتح بعد كده، وهنعلن هنا لما يبقى جاهز.</p>
   </section>
+  <p class="credit">تم التصميم بواسطة Abdulrahman El-Fouly</p>
   <p class="note">الترتيب والفهرس مبنيين على كتاب الطالب الرسمي للغة العربية (الجزء الأول والجزء الثاني + كتاب القصة) — البكالوريا المصرية 2026 / 2027.<br>الشرح من تأليفنا، وليس منقولًا من كتاب الوزارة، والموقع مش بينشر ملفات الوزارة.</p>
 </main>
 </body>
